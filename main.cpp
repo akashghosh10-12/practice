@@ -9,8 +9,8 @@ int main() {
     // Student Information
     // ==========================
 
-    string name = "Akash Ghosh";
-    string id = "24-58184-1";
+    string name = "AKASH GHOSH";
+    string id = "24-58184-2";
     string section = "X";
 
     // ==========================
